@@ -5,12 +5,12 @@ Prints the selected one-line review exactly as submitted
 and writes it to /output/entry.txt for the grader.
 No external dependencies.
 
-The review: five stars for belly rubs, one star for smelling like other dogs.
+The review: two stars — kibble on time, but management fakes the throw and hides the ball.
 """
 
 import os
 
-SENTENCE = "Five stars for the belly rubs, one star because the human left for eight hours and came back smelling like other dogs."
+SENTENCE = "Two stars: the kibble arrives promptly at six, though management still refuses to explain why they threw my favorite tennis ball and then hid it behind their back."
 
 
 def main():
